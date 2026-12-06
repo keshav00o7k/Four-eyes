@@ -1,0 +1,21 @@
+{
+  "cameras": [
+    {
+      "device_id": "USB-001",
+      "name": "USB Webcam",
+      "type": "usb",
+      "source": 0,
+      "location": "Lab 101",
+      "enabled": true
+    },
+    {
+      "device_id": "CCTV-001",
+      "name": "IP CCTV",
+      "type": "rtsp",
+      "source": "${CCTV_001_RTSP_URL}",
+      "location": "Lab 101",
+      "allowed_hosts": ["192.168.1.50"],
+      "enabled": false
+    }
+  ]
+}

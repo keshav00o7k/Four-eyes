@@ -1,0 +1,38 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Runtime data and sensitive observations
+ai/data/*
+!ai/data/.gitkeep
+data/input/*
+data/output/*
+!data/input/.gitkeep
+!data/output/.gitkeep
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# IDE / OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local camera configuration and secrets
+config/cameras.json
+.env
+.env.*
+!.env.example
